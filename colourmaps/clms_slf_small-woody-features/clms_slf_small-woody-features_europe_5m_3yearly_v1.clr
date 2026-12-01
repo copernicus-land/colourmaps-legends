@@ -1,0 +1,3 @@
+0 240 240 240 255 0: All non SWF covered areas
+1 215 245 0 255 1: SWF covered areas
+255 0 0 0 255 255: Outside area
