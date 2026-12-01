@@ -1,0 +1,1754 @@
+{
+  "type": "CIMLayerDocument",
+  "version": "3.5.0",
+  "build": 57366,
+  "layers": [
+    "CIMPATH=Map/HRLSLF_SWF_S2024_R100m_E09N27_03035_V01_R00_20260731_tif.json"
+  ],
+  "layerDefinitions": [
+    {
+      "type": "CIMRasterLayer",
+      "name": "CLMS_HRLSLF_SWF_S2024_R100m_E09N27_03035_V01_R00_20260731.tif",
+      "uRI": "CIMPATH=Map/HRLSLF_SWF_S2024_R100m_E09N27_03035_V01_R00_20260731_tif.json",
+      "sourceModifiedTime": {
+        "type": "TimeInstant"
+      },
+      "useSourceMetadata": true,
+      "description": "CLMS_HRLSLF_SWF_S2024_R100m_E09N27_03035_V01_R00_20260731.tif",
+      "layerElevation": {
+        "type": "CIMLayerElevationSurface",
+        "elevationSurfaceLayerURI": "CIMPATH=Map/2236c808c3ed41cbbef92fc2e024ccfa.json"
+      },
+      "layerType": "Operational",
+      "showLegends": true,
+      "visibility": true,
+      "displayCacheType": "Permanent",
+      "maxDisplayCacheAge": 5,
+      "showPopups": true,
+      "serviceLayerID": -1,
+      "refreshRate": -1,
+      "refreshRateUnit": "esriTimeUnitsSeconds",
+      "blendingMode": "Alpha",
+      "allowDrapingOnIntegratedMesh": true,
+      "dataConnection": {
+        "type": "CIMStandardDataConnection",
+        "workspaceConnectionString": "DATABASE=..\\..\\products\\slf_2024\\qc_tool_delivery\\E09N27",
+        "workspaceFactory": "Raster",
+        "dataset": "CLMS_HRLSLF_SWF_S2024_R100m_E09N27_03035_V01_R00_20260731.tif",
+        "datasetType": "esriDTAny"
+      },
+      "colorizer": {
+        "type": "CIMRasterUniqueValueColorizer",
+        "resamplingType": "NearestNeighbor",
+        "noDataColor": {
+          "type": "CIMRGBColor",
+          "values": [
+            255,
+            255,
+            255,
+            0
+          ]
+        },
+        "fieldName": "class_name",
+        "groups": [
+          {
+            "type": "CIMRasterUniqueValueGroup",
+            "classes": [
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "0"
+                ],
+                "label": "0: All non-SWF covered areas",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    240,
+                    240,
+                    240,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "1"
+                ],
+                "label": "1: 1% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    168,
+                    255,
+                    172,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "2"
+                ],
+                "label": "2: 2% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    166,
+                    253,
+                    170,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "3"
+                ],
+                "label": "3: 3% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    165,
+                    251,
+                    169,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "4"
+                ],
+                "label": "4: 4% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    163,
+                    249,
+                    167,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "5"
+                ],
+                "label": "5: 5% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    161,
+                    247,
+                    165,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "6"
+                ],
+                "label": "6: 6% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    160,
+                    245,
+                    164,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "7"
+                ],
+                "label": "7: 7% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    158,
+                    243,
+                    162,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "8"
+                ],
+                "label": "8: 8% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    156,
+                    241,
+                    160,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "9"
+                ],
+                "label": "9: 9% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    154,
+                    239,
+                    158,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "10"
+                ],
+                "label": "10: 10% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    153,
+                    238,
+                    157,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "11"
+                ],
+                "label": "11: 11% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    151,
+                    236,
+                    155,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "12"
+                ],
+                "label": "12: 12% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    149,
+                    234,
+                    153,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "13"
+                ],
+                "label": "13: 13% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    148,
+                    232,
+                    152,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "14"
+                ],
+                "label": "14: 14% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    146,
+                    230,
+                    150,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "15"
+                ],
+                "label": "15: 15% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    144,
+                    228,
+                    148,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "16"
+                ],
+                "label": "16: 16% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    143,
+                    226,
+                    147,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "17"
+                ],
+                "label": "17: 17% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    141,
+                    224,
+                    145,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "18"
+                ],
+                "label": "18: 18% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    139,
+                    222,
+                    143,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "19"
+                ],
+                "label": "19: 19% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    138,
+                    220,
+                    142,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "20"
+                ],
+                "label": "20: 20% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    136,
+                    218,
+                    140,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "21"
+                ],
+                "label": "21: 21% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    134,
+                    216,
+                    138,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "22"
+                ],
+                "label": "22: 22% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    132,
+                    214,
+                    136,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "23"
+                ],
+                "label": "23: 23% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    131,
+                    212,
+                    135,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "24"
+                ],
+                "label": "24: 24% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    129,
+                    210,
+                    133,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "25"
+                ],
+                "label": "25: 25% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    127,
+                    208,
+                    131,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "26"
+                ],
+                "label": "26: 26% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    126,
+                    207,
+                    130,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "27"
+                ],
+                "label": "27: 27% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    124,
+                    205,
+                    128,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "28"
+                ],
+                "label": "28: 28% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    122,
+                    203,
+                    126,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "29"
+                ],
+                "label": "29: 29% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    121,
+                    201,
+                    125,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "30"
+                ],
+                "label": "30: 30% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    119,
+                    199,
+                    123,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "31"
+                ],
+                "label": "31: 31% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    117,
+                    197,
+                    121,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "32"
+                ],
+                "label": "32: 32% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    115,
+                    195,
+                    119,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "33"
+                ],
+                "label": "33: 33% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    114,
+                    193,
+                    118,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "34"
+                ],
+                "label": "34: 34% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    112,
+                    191,
+                    116,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "35"
+                ],
+                "label": "35: 35% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    110,
+                    189,
+                    114,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "36"
+                ],
+                "label": "36: 36% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    109,
+                    187,
+                    113,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "37"
+                ],
+                "label": "37: 37% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    107,
+                    185,
+                    111,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "38"
+                ],
+                "label": "38: 38% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    105,
+                    183,
+                    109,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "39"
+                ],
+                "label": "39: 39% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    104,
+                    181,
+                    108,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "40"
+                ],
+                "label": "40: 40% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    102,
+                    179,
+                    106,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "41"
+                ],
+                "label": "41: 41% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    100,
+                    177,
+                    104,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "42"
+                ],
+                "label": "42: 42% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    99,
+                    176,
+                    103,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "43"
+                ],
+                "label": "43: 43% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    97,
+                    174,
+                    101,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "44"
+                ],
+                "label": "44: 44% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    95,
+                    172,
+                    99,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "45"
+                ],
+                "label": "45: 45% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    93,
+                    170,
+                    97,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "46"
+                ],
+                "label": "46: 46% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    92,
+                    168,
+                    96,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "47"
+                ],
+                "label": "47: 47% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    90,
+                    166,
+                    94,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "48"
+                ],
+                "label": "48: 48% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    88,
+                    164,
+                    92,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "49"
+                ],
+                "label": "49: 49% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    87,
+                    162,
+                    91,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "50"
+                ],
+                "label": "50: 50% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    85,
+                    160,
+                    89,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "51"
+                ],
+                "label": "51: 51% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    84,
+                    159,
+                    88,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "52"
+                ],
+                "label": "52: 52% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    83,
+                    157,
+                    87,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "53"
+                ],
+                "label": "53: 53% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    82,
+                    156,
+                    86,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "54"
+                ],
+                "label": "54: 54% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    80,
+                    155,
+                    85,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "55"
+                ],
+                "label": "55: 55% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    79,
+                    153,
+                    84,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "56"
+                ],
+                "label": "56: 56% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    78,
+                    152,
+                    83,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "57"
+                ],
+                "label": "57: 57% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    77,
+                    150,
+                    82,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "58"
+                ],
+                "label": "58: 58% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    76,
+                    149,
+                    81,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "59"
+                ],
+                "label": "59: 59% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    75,
+                    148,
+                    79,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "60"
+                ],
+                "label": "60: 60% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    74,
+                    146,
+                    78,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "61"
+                ],
+                "label": "61: 61% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    72,
+                    145,
+                    77,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "62"
+                ],
+                "label": "62: 62% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    71,
+                    144,
+                    76,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "63"
+                ],
+                "label": "63: 63% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    70,
+                    142,
+                    75,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "64"
+                ],
+                "label": "64: 64% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    69,
+                    141,
+                    74,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "65"
+                ],
+                "label": "65: 65% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    68,
+                    140,
+                    73,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "66"
+                ],
+                "label": "66: 66% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    67,
+                    138,
+                    72,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "67"
+                ],
+                "label": "67: 67% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    66,
+                    137,
+                    71,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "68"
+                ],
+                "label": "68: 68% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    64,
+                    136,
+                    70,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "69"
+                ],
+                "label": "69: 69% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    63,
+                    134,
+                    69,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "70"
+                ],
+                "label": "70: 70% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    62,
+                    133,
+                    68,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "71"
+                ],
+                "label": "71: 71% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    61,
+                    131,
+                    67,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "72"
+                ],
+                "label": "72: 72% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    60,
+                    130,
+                    66,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "73"
+                ],
+                "label": "73: 73% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    59,
+                    129,
+                    65,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "74"
+                ],
+                "label": "74: 74% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    58,
+                    127,
+                    64,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "75"
+                ],
+                "label": "75: 75% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    56,
+                    126,
+                    62,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "76"
+                ],
+                "label": "76: 76% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    55,
+                    125,
+                    61,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "77"
+                ],
+                "label": "77: 77% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    54,
+                    123,
+                    60,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "78"
+                ],
+                "label": "78: 78% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    53,
+                    122,
+                    59,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "79"
+                ],
+                "label": "79: 79% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    52,
+                    121,
+                    58,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "80"
+                ],
+                "label": "80: 80% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    51,
+                    119,
+                    57,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "81"
+                ],
+                "label": "81: 81% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    50,
+                    118,
+                    56,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "82"
+                ],
+                "label": "82: 82% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    49,
+                    116,
+                    55,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "83"
+                ],
+                "label": "83: 83% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    47,
+                    115,
+                    54,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "84"
+                ],
+                "label": "84: 84% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    46,
+                    114,
+                    53,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "85"
+                ],
+                "label": "85: 85% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    45,
+                    112,
+                    52,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "86"
+                ],
+                "label": "86: 86% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    44,
+                    111,
+                    51,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "87"
+                ],
+                "label": "87: 87% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    43,
+                    110,
+                    50,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "88"
+                ],
+                "label": "88: 88% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    42,
+                    108,
+                    49,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "89"
+                ],
+                "label": "89: 89% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    41,
+                    107,
+                    48,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "90"
+                ],
+                "label": "90: 90% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    39,
+                    106,
+                    47,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "91"
+                ],
+                "label": "91: 91% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    38,
+                    104,
+                    46,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "92"
+                ],
+                "label": "92: 92% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    37,
+                    103,
+                    44,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "93"
+                ],
+                "label": "93: 93% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    36,
+                    102,
+                    43,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "94"
+                ],
+                "label": "94: 94% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    35,
+                    100,
+                    42,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "95"
+                ],
+                "label": "95: 95% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    34,
+                    99,
+                    41,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "96"
+                ],
+                "label": "96: 96% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    33,
+                    97,
+                    40,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "97"
+                ],
+                "label": "97: 97% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    31,
+                    96,
+                    39,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "98"
+                ],
+                "label": "98: 98% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    30,
+                    95,
+                    38,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "99"
+                ],
+                "label": "99: 99% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    29,
+                    93,
+                    37,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "100"
+                ],
+                "label": "100: 100% SWF density",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    28,
+                    92,
+                    36,
+                    100
+                  ]
+                }
+              },
+              {
+                "type": "CIMRasterUniqueValueClass",
+                "values": [
+                  "255"
+                ],
+                "label": "255: Outside area",
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    0,
+                    0,
+                    0,
+                    100
+                  ]
+                }
+              }
+            ],
+            "heading": "class_name"
+          }
+        ]
+      },
+      "attributeTable": {
+        "type": "CIMRasterTable",
+        "displayField": "class_name",
+        "editable": true
+      }
+    }
+  ],
+  "rGBColorProfile": "sRGB IEC61966-2.1",
+  "cMYKColorProfile": "U.S. Web Coated (SWOP) v2",
+  "elevationSurfaceLayerDefinitions": [
+    {
+      "type": "CIMElevationSurfaceLayer",
+      "name": "Ground",
+      "uRI": "CIMPATH=Map/2236c808c3ed41cbbef92fc2e024ccfa.json",
+      "sourceModifiedTime": {
+        "type": "TimeInstant"
+      },
+      "useSourceMetadata": true,
+      "description": "Ground",
+      "expanded": true,
+      "layer3DProperties": {
+        "type": "CIM3DLayerProperties",
+        "castShadows": true,
+        "isLayerLit": true,
+        "layerFaceCulling": "None",
+        "preloadTextureCutoffHigh": 0.3,
+        "preloadTextureCutoffLow": 0.6,
+        "textureCutoffHigh": 0.3,
+        "textureCutoffLow": 0.6,
+        "useCompressedTextures": true,
+        "verticalExaggeration": 1,
+        "exaggerationMode": "ScaleZ",
+        "lighting": "OneSideDataNormal",
+        "optimizeMarkerTransparency": true
+      },
+      "layerType": "Operational",
+      "showLegends": false,
+      "visibility": true,
+      "displayCacheType": "Permanent",
+      "maxDisplayCacheAge": 5,
+      "showPopups": true,
+      "serviceLayerID": -1,
+      "refreshRate": -1,
+      "refreshRateUnit": "esriTimeUnitsSeconds",
+      "blendingMode": "Alpha",
+      "allowDrapingOnIntegratedMesh": true,
+      "elevationMode": "BaseGlobeSurface",
+      "verticalExaggeration": 1,
+      "color": {
+        "type": "CIMRGBColor",
+        "values": [
+          255,
+          255,
+          255,
+          100
+        ]
+      },
+      "surfaceTINShadingMode": "Smooth"
+    }
+  ]
+}

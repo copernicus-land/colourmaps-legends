@@ -1,0 +1,4 @@
+0 240 240 240 255 0: Non forested area
+1 121 83 43 255 1: Forested area
+254 153 153 153 255 254: Unclassified
+255 0 0 0 255 255: Outside area

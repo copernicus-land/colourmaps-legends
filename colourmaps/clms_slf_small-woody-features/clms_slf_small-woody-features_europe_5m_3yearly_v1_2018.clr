@@ -1,0 +1,4 @@
+0 240 240 240 255 0: Non SWF area
+1 215 245 0 255 1: SWF area
+254 153 153 153 255 254: Unclassifiable
+255 0 0 0 255 255: Outside area
